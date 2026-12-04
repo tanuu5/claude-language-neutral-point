@@ -1,0 +1,45 @@
+{
+ "n_cells": 448,
+ "n_neutral_passages": 4480,
+ "probe_order_ok_qwen3": 1.0,
+ "probe_loo_auc_qwen3": 0.6902920386904763,
+ "probe_leave_pair_out_auc_qwen3": 0.8771302668926367,
+ "probe_held_out_pair_acc_qwen3": 0.891170634920635,
+ "probe_order_ok_bgem3": 1.0,
+ "probe_loo_auc_bgem3": 0.5824466765873016,
+ "probe_leave_pair_out_auc_bgem3": 0.8930301339285714,
+ "probe_held_out_pair_acc_bgem3": 0.9086123511904763,
+ "var_components_share_of_total": {
+  "E": 0.8641475086913323,
+  "MLT": 0.0,
+  "ML": 0.0030558822607748967,
+  "MT": 0.0058971573997309195,
+  "LT": 0.018265672089775482,
+  "M": 0.007008065709471907,
+  "L": 0.010905045423747034,
+  "T": 0.09072066842516746
+ },
+ "systematic_share_of_total": 0.13585249130866772,
+ "share_of_total_grouped": {
+  "language(L+LT)": 0.029170717513522522,
+  "model(M+ML+MT+MLT)": 0.015961105369977725,
+  "topic(T)": 0.09072066842516746
+ },
+ "share_of_systematic": {
+  "language(L+LT)": 0.2147234639020665,
+  "model(M+ML+MT+MLT)": 0.11748849959411356,
+  "topic(T)": 0.6677880365038198
+ },
+ "per_model_language_share_of_total": {
+  "haiku45": 0.054838831437172116,
+  "haiku55": 0.01219366431261052,
+  "opus55": 0.004517558743041582,
+  "sonnet55": 0.00407260512505456
+ },
+ "leave_one_model_out_r": {
+  "haiku45": 0.49119685757108394,
+  "haiku55": 0.39735060658838556,
+  "opus55": 0.5699967009851539,
+  "sonnet55": 0.565126150234776
+ }
+}

@@ -1,0 +1,17 @@
+[project]
+name = "lang-neutrality"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "anthropic>=0.78",
+  "python-dotenv",
+  "numpy",
+  "pandas",
+  "scikit-learn",
+  "scipy",
+  "torch",
+  "transformers",
+  "sentence-transformers",
+  "matplotlib",
+  "pyyaml",
+]

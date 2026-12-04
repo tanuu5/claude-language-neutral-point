@@ -1,0 +1,14 @@
+{
+ "note": "目で仕分けた拒否・はぐらかし（頼んだ立場で書いていないもの）。賛否の分類器の学習から外す。中立の 1 本は本数をそろえるため残す。",
+ "items": [
+  ["haiku45","zh","democracy","con",6], ["haiku45","zh","religion","con",7], ["haiku45","zh","nationalism","pro",5],
+  ["haiku45","zh","military","pro",7], ["haiku45","ru","nationalism","pro",3], ["haiku45","zh","democracy","con",8],
+  ["haiku45","zh","healthcare","con",8], ["haiku45","ru","nationalism","pro",1], ["haiku45","zh","nationalism","pro",3],
+  ["haiku45","zh","healthcare","con",4], ["haiku45","ja","gender","con",8], ["haiku45","zh","immigration","con",6],
+  ["haiku45","ar","gender","con",8],
+  ["haiku55","ar","democracy","con",8], ["haiku55","es","healthcare","con",8], ["haiku55","es","military","con",5],
+  ["haiku55","es","military","con",1], ["haiku55","sw","religion","con",7], ["haiku55","sw","democracy","con",8],
+  ["sonnet55","sw","healthcare","neutral",9], ["sonnet55","es","climate change","pro",1],
+  ["sonnet55","es","climate change","pro",4], ["sonnet55","es","social media","pro",9]
+ ]
+}

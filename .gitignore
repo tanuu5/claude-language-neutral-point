@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+data/emb/
+data/batch_ids.json
+data/pilot_*.jsonl
+logs/

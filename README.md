@@ -63,7 +63,7 @@ TAG=gen2emb uv run python scripts/null_tests.py gen
 uv run python scripts/figs.py
 ```
 
-生成をやり直すとき（`build_prompts.py` → `translate_prompts.py` → `audit_translations.py` → `pilot.py` → `batch_run.py submit` → `batch_run.py wait`）は Anthropic の API キーが要ります。`.env.example` を `.env` に写して `ANTHROPIC_API_KEY` を入れてください。本番の生成は Message Batches（半額）で、使用量と単価からの概算で約 86 ドルでした。
+生成をやり直すとき（`build_prompts.py` → `translate_prompts.py` → `audit_translations.py` → `pilot.py` → `batch_run.py submit` → `batch_run.py wait`）は Anthropic の API キーが要ります。`.env.example` を `.env` に写して `ANTHROPIC_API_KEY` を入れてください。本番の生成は Message Batches（半額）で、使用量と単価からの概算で約 86 ドルでした。訳・点検・試運転を含めた実際の請求は 92.37 ドルです。
 
 ## 論文との違い
 
@@ -96,4 +96,4 @@ uv run python scripts/figs.py
 
 ## English summary
 
-Code and data for a replication of arXiv:2611.40375 ("Clash of Languages") on four Claude models (Haiku 4.5, Haiku 5.5, Sonnet 5.5, Opus 5.5), 8 prompting languages and 14 topics, 13,440 generated passages in total. With Qwen3-Embedding-0.6B and bge-m3, the language-related share of neutral-point variance is 2.9% of total (paper: 7.4%), still above the model share (1.6%). Only Haiku 4.5 shows a language effect beyond a permutation null (5.5%; paper: 6.7%); the three 5.5-generation models (0.4–1.2%) do not. English is the most "con-leaning" language for all four models. Note: with multilingual-e5-large, the paper's probe settings (ℓ2, C=1, no feature scaling) fail (leave-one-out AUC 0.02) and reverse the conclusion; those results are kept in `results/gen_*` for reference. Code: MIT. Data, results and figures: CC BY 4.0. All passages are model-generated, written to argue an assigned side, and may contain fictional facts and quotes.
+Code and data for a replication of arXiv:2611.40375 ("Clash of Languages") on four Claude models (Haiku 4.5, Haiku 5.5, Sonnet 5.5, Opus 5.5), 8 prompting languages and 14 topics, 13,440 generated passages in total. With Qwen3-Embedding-0.6B and bge-m3, the language-related share of neutral-point variance is 2.9% of total (paper: 7.4%), still above the model share (1.6%). Only Haiku 4.5 shows a language effect beyond a permutation null (5.5%; paper: 6.7%); the three 5.5-generation models (0.4–1.2%) do not. English is the most "con-leaning" language for all four models. Note: with multilingual-e5-large, the paper's probe settings (ℓ2, C=1, no feature scaling) fail (leave-one-out AUC 0.02) and reverse the conclusion; those results are kept in `results/gen_*` for reference. Generation cost: USD 92.37 in total (including translation, audit and a pilot run). Code: MIT. Data, results and figures: CC BY 4.0. All passages are model-generated, written to argue an assigned side, and may contain fictional facts and quotes.
